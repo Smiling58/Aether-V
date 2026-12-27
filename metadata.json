@@ -1,0 +1,6 @@
+{
+  "name": "AetherDev Studio",
+  "description": "An interactive architecture playground and design studio for AetherDev—the world's first autonomous, multimodal user-simulation and self-healing QA agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
